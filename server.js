@@ -3,7 +3,7 @@
 // ===============================
 
 const STRIPE_SECRET_KEY = "sk_test_51SZ0OFGX9sr6VXMU10zDbCMpmfQ0WGSrMPNjVB7B6GzGwnsL5l11Ep2Lj7gQ7elMphCit1yZ7fGX7F6qZrKd4MzR00WqFzMTVB";
-const FRONTEND_URL = "https://cydniet.github.io/midnightgardenus";
+const FRONTEND_URL = "https://cydniet.github.io/midnightgardenus/";
 
 import express from "express";
 import cors from "cors";
