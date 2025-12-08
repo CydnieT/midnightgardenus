@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>The Midnight Garden x Murphy Made</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The Midnight Garden x Murphy Made – dark feminine, witchy, Afro-futurist digital art, planners, and ritual tools.">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Montserrat:wght@300;400;500;600;700&family=Cinzel+Decorative:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-dark: #050309;
+      --bg-deep: #0C0715;
+      --accent-gold: #C9A14A;
+      --accent-green: #4C7A49;
+      --accent-purple: #702F8A;
+      --accent-ether: #4A7E9E;
+      --text-main: #F5F2FF;
+      --text-muted: #B2A8CC;
+      --border-soft: rgba(255,255,255,0.08);
+      --radius-xl: 24px;
+      --radius-lg: 18px;
+      --shadow-soft: 0 18px 45px rgba(0,0,0,0.65);
+      --shadow-subtle: 0 12px 30px rgba(0,0,0,0.45);
+      --max-width: 1120px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Montserrat', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background:
+        radial-gradient(circle at top, #1C0F24 0, #050309 55%);
+      color: var(--text-main);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: -40%;
+      background:
+        radial-gradient(circle at 20% 0, rgba(112,47,138,0.25), transparent 60%),
+        radial-gradient(circle at 80% 100%, rgba(74,126,158,0.22), transparent 55%);
+      opacity: 0.7;
+      mix-blend-mode: screen;
+      pointer-events: none;
+      z-index: -2;
+      animation: auraShift 26s ease-in-out infinite alternate;
+    }
+
+    @keyframes auraShift {
+      0% { transform: translate3d(0,0,0) scale(1); }
+      50% { transform: translate3d(-40px,20px,0) scale(1.05); }
+      100% { transform: translate3d(40px,-30px,0) scale(1.08); }
+    }
+
+    a {
+      color: var(--accent-gold);
+      text-decoration: none;
+      transition: color 0.18s ease, opacity 0.18s ease;
+    }
+
+    a:hover {
+      text-decoration: none;
+      color: #FFE6A6;
+      opacity: 0.9;
+    }
+
+    .shell {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 20px 16px 64px;
+    }
+
+    /* HEADER */
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 12px 18px;
+      margin-bottom: 28px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, rgba(201,161,74,0.16), rgba(112,47,138,0.14));
+      border: 1px solid rgba(255,255,2
